@@ -134,7 +134,7 @@ function animateAll(data) {
   data.names.forEach((_, start) => {
     const pts = pathPoints(n, data.rungs, start);
     const color = COLORS[start % COLORS.length];
-    const speed = 400; // ms per segment-ish
+    const speed = 150; // ms per segment-ish
     let seg = 0, t = 0;
     let last = performance.now();
 
