@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>사다리타기</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <h1>사다리타기 게임</h1>
+
+  <section class="panel">
+    <label>
+      참여자 인원수 (2~10명)
+      <input type="number" id="player-count" min="2" max="10" value="4">
+    </label>
+    <button id="make-inputs">입력칸 생성</button>
+  </section>
+
+  <section class="panel">
+    <div id="inputs" class="inputs"></div>
+    <button id="start" class="primary" disabled>사다리 시작</button>
+  </section>
+
+  <section class="panel ladder-wrap">
+    <canvas id="ladder"></canvas>
+  </section>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <div class="banner">최종 결정!</div>
+      <ul id="result-list"></ul>
+      <button id="close-modal" class="primary">확인</button>
+    </div>
+  </div>
+
+  <canvas id="confetti" class="hidden"></canvas>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
